@@ -1,11 +1,11 @@
 {
-  "name": "GYM PRO - Entrenamiento muscular",
+  "name": "GYM PRO 2.0",
   "short_name": "GYM PRO",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#101216",
-  "theme_color": "#15171b",
-  "description": "Rutinas ilustradas, atlas muscular y seguimiento de progreso.",
+  "background_color": "#101217",
+  "theme_color": "#111318",
+  "description": "Perfil, evaluación, rutinas personalizadas, técnica y progreso.",
   "icons": [
     {
       "src": "icon-192.png",
